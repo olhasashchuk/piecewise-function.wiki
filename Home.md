@@ -6,8 +6,8 @@ The Piecewise Function Calculator is a C++ console application developed at NTU 
 
 **Author:** Olha Sashchuk
 
-1. [Purpose](https://github.com/olhasashchuk/piecewise-function/wiki/Purpose) — project goal, definitions, system overview, and references.
-2. [Overall Description](https://github.com/olhasashchuk/piecewise-function/wiki/Overall-Description) — interfaces, main functions, users, and constraints.
-3. [Specific Requirements](https://github.com/olhasashchuk/piecewise-function/wiki/Specific-Requirements) — functional requirements, Formula, system attributes, and verification examples.
+1. [Purpose](https://github.com/olhasashchuk/piecewise-function/wiki/1.-Purpose) — project goal, definitions, system overview, and references.
+2. [Overall Description](https://github.com/olhasashchuk/piecewise-function/wiki/2.-Overall-Description) — interfaces, main functions, users, and constraints.
+3. [Specific Requirements](https://github.com/olhasashchuk/piecewise-function/wiki/3.-Specific-Requirements) — functional requirements, Formula, system attributes, and verification examples.
 
 [Source code](https://github.com/olhasashchuk/piecewise-function)
